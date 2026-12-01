@@ -1,0 +1,296 @@
+/* =========================================================
+MUHAMMAD EKA RAMADLAN // FUTURISTIC TECH PORTFOLIO CSS
+========================================================= */
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+width: 8px;
+}
+
+::-webkit-scrollbar-track {
+background: #060913;
+}
+
+::-webkit-scrollbar-thumb {
+background: linear-gradient(180deg, #00f3ff, #8b5cf6);
+border-radius: 9999px;
+}
+
+/* Base Body Styling */
+body {
+background-color: #060913;
+color: #e2e8f0;
+overflow-x: hidden;
+transition: background-color 0.45s cubic-bezier(0.22, 1, 0.36, 1), color 0.35s ease;
+}
+
+/* Cyber Grid Background Overlay */
+.cyber-grid {
+background-size: 45px 45px;
+background-image:
+linear-gradient(to right, rgba(0, 243, 255, 0.04) 1px, transparent 1px),
+linear-gradient(to bottom, rgba(139, 92, 246, 0.04) 1px, transparent 1px);
+}
+
+/* Glassmorphism Card Panel */
+.glass-panel {
+background: rgba(13, 19, 38, 0.65);
+backdrop-filter: blur(14px);
+-webkit-backdrop-filter: blur(14px);
+border: 1px solid rgba(0, 243, 255, 0.18);
+box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.45);
+transition: background-color 0.4s ease, border-color 0.3s ease, box-shadow 0.3s ease, color 0.3s ease;
+}
+
+.glass-panel:hover {
+border-color: rgba(0, 243, 255, 0.45);
+box-shadow: 0 0 25px rgba(0, 243, 255, 0.15);
+}
+
+/* Neon Glow Text & Borders */
+.text-glow-cyan {
+text-shadow: 0 0 15px rgba(0, 243, 255, 0.55);
+}
+
+.text-glow-purple {
+text-shadow: 0 0 15px rgba(139, 92, 246, 0.6);
+}
+
+.box-glow-cyan {
+box-shadow: 0 0 20px rgba(0, 243, 255, 0.3);
+}
+
+.box-glow-purple {
+box-shadow: 0 0 20px rgba(139, 92, 246, 0.35);
+}
+
+/* Hologram Avatar Ring */
+.holo-ring {
+background: conic-gradient(from 0deg, #00f3ff, #8b5cf6, #ec4899, #00f3ff);
+}
+
+/* Custom Cursor Follower (Desktop) */
+@media (pointer: fine) {
+#cursor-glow {
+pointer-events: none;
+position: fixed;
+width: 340px;
+height: 340px;
+border-radius: 50%;
+background: radial-gradient(circle, rgba(0, 243, 255, 0.11) 0%, rgba(139, 92, 246, 0.05) 45%, transparent 70%);
+transform: translate(-50%, -50%);
+z-index: 1;
+transition: opacity 0.3s ease, background 0.4s ease;
+}
+}
+
+/* Reveal on Scroll Animation */
+.reveal {
+opacity: 0;
+transform: translateY(28px);
+transition: all 0.75s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal.active {
+opacity: 1;
+transform: translateY(0);
+}
+
+/* 3D Card Tilt Transition */
+.tilt-card {
+transform-style: preserve-3d;
+transition: transform 0.2s ease-out, border-color 0.3s ease, box-shadow 0.3s ease, background-color 0.4s ease;
+}
+
+/* =========================================================
+   LIGHT MODE THEME OVERRIDES (CLEAN FUTURISTIC DAYLIGHT)
+   ========================================================= */
+body.light-theme {
+background-color: #f1f6fc;
+color: #0f172a;
+}
+
+body.light-theme ::-webkit-scrollbar-track {
+background: #e2e8f0;
+}
+
+body.light-theme ::-webkit-scrollbar-thumb {
+background: linear-gradient(180deg, #0284c7, #7c3aed);
+}
+
+body.light-theme.cyber-grid {
+background-image:
+linear-gradient(to right, rgba(2, 132, 199, 0.07) 1px, transparent 1px),
+linear-gradient(to bottom, rgba(124, 58, 237, 0.06) 1px, transparent 1px);
+}
+
+body.light-theme #cursor-glow {
+background: radial-gradient(circle, rgba(2, 132, 199, 0.12) 0%, rgba(124, 58, 237, 0.06) 45%, transparent 70%);
+}
+
+body.light-theme #navbar.bg-\[\#060913\]\/85 {
+background-color: rgba(255, 255, 255, 0.88) !important;
+border-color: rgba(2, 132, 199, 0.22) !important;
+}
+
+body.light-theme .brand-inner,
+body.light-theme .avatar-inner {
+background-color: #ffffff !important;
+border-color: rgba(2, 132, 199, 0.35) !important;
+}
+
+body.light-theme .brand-title,
+body.light-theme .hero-name,
+body.light-theme .typing-role,
+body.light-theme .section-heading,
+body.light-theme .card-title,
+body.light-theme .skill-label,
+body.light-theme .email-value,
+body.light-theme .card-badge-title {
+color: #0f172a !important;
+}
+
+body.light-theme .hero-desc,
+body.light-theme .body-copy,
+body.light-theme .typing-line {
+color: #1e293b !important;
+}
+
+body.light-theme .muted-copy,
+body.light-theme .field-label {
+color: #475569 !important;
+}
+
+body.light-theme .desktop-nav {
+background-color: rgba(255, 255, 255, 0.85) !important;
+border-color: rgba(2, 132, 199, 0.25) !important;
+box-shadow: 0 6px 24px rgba(15, 23, 42, 0.06);
+}
+
+body.light-theme .nav-link {
+color: #334155 !important;
+}
+
+body.light-theme .nav-link:hover,
+body.light-theme .nav-link.text-cyan-400 {
+color: #0284c7 !important;
+background-color: rgba(2, 132, 199, 0.12) !important;
+}
+
+body.light-theme .mobile-nav-link {
+color: #1e293b !important;
+}
+
+body.light-theme .mobile-nav-link.text-cyan-400 {
+color: #0284c7 !important;
+background-color: rgba(2, 132, 199, 0.12) !important;
+}
+
+body.light-theme .glass-panel {
+background: rgba(255, 255, 255, 0.84);
+backdrop-filter: blur(16px);
+-webkit-backdrop-filter: blur(16px);
+border: 1px solid rgba(2, 132, 199, 0.2);
+color: #0f172a;
+box-shadow: 0 10px 30px -10px rgba(15, 23, 42, 0.12);
+}
+
+body.light-theme .glass-panel:hover {
+border-color: rgba(2, 132, 199, 0.5);
+box-shadow: 0 14px 34px -8px rgba(2, 132, 199, 0.18);
+}
+
+body.light-theme .secondary-cta {
+color: #0f172a !important;
+border-color: rgba(124, 58, 237, 0.35) !important;
+}
+
+body.light-theme .theme-track {
+background-color: #e0f2fe !important;
+border-color: rgba(2, 132, 199, 0.4) !important;
+}
+
+body.light-theme #theme-thumb {
+transform: translateX(16px);
+background: linear-gradient(135deg, #f59e0b, #f97316);
+box-shadow: 0 0 10px rgba(245, 158, 11, 0.55);
+}
+
+body.light-theme .text-glow-cyan {
+text-shadow: 0 0 18px rgba(2, 132, 199, 0.25);
+}
+
+body.light-theme .box-glow-cyan {
+box-shadow: 0 10px 24px -8px rgba(2, 132, 199, 0.25);
+}
+
+body.light-theme .box-glow-purple {
+box-shadow: 0 10px 24px -8px rgba(124, 58, 237, 0.24);
+}
+
+body.light-theme .band-section {
+background-color: rgba(226, 238, 252, 0.55) !important;
+border-color: rgba(148, 163, 184, 0.3) !important;
+}
+
+body.light-theme .panel-divider,
+body.light-theme .card-footer-divider {
+border-color: rgba(148, 163, 184, 0.3) !important;
+}
+
+body.light-theme .sub-box,
+body.light-theme .email-box,
+body.light-theme .social-pill {
+background-color: rgba(248, 250, 252, 0.95) !important;
+border-color: rgba(148, 163, 184, 0.35) !important;
+color: #0f172a !important;
+}
+
+body.light-theme .social-pill:hover {
+border-color: #0284c7 !important;
+background-color: rgba(2, 132, 199, 0.08) !important;
+}
+
+body.light-theme .progress-track {
+background-color: #e2e8f0 !important;
+border-color: rgba(148, 163, 184, 0.35) !important;
+}
+
+body.light-theme .chip-tag {
+background-color: #f8fafc !important;
+color: #0369a1 !important;
+border-color: rgba(2, 132, 199, 0.28) !important;
+}
+
+body.light-theme .icon-action-btn,
+body.light-theme .modal-close-btn,
+body.light-theme .modal-secondary-btn {
+background-color: #f1f5f9 !important;
+border-color: rgba(148, 163, 184, 0.45) !important;
+color: #1e293b !important;
+}
+
+body.light-theme .form-field {
+background-color: #ffffff !important;
+border-color: rgba(148, 163, 184, 0.55) !important;
+color: #0f172a !important;
+}
+
+body.light-theme .form-field:focus {
+border-color: #0284c7 !important;
+}
+
+body.light-theme .cert-frame,
+body.light-theme .cert-lightbox-stage {
+background-color: #e2e8f0 !important;
+}
+
+body.light-theme .cert-badge {
+background-color: rgba(255, 255, 255, 0.92) !important;
+}
+
+body.light-theme .site-footer {
+background-color: #e2e8f0 !important;
+border-color: rgba(148, 163, 184, 0.45) !important;
+color: #334155 !important;
+}
